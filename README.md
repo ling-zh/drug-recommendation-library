@@ -84,3 +84,5 @@ papers/
 | Traceable Drug Recommendation over Medical Knowledge Graphs | MediKS@CIKM 2025（workshop） | [arXiv:2510.27274](https://arxiv.org/abs/2510.27274)，workshop 不计入 CCF 目录 |
 | MMM: Quantum-Chemical Molecular Representation Learning for Combinatorial Drug Recommendation | MICCAI PRIME 2025（workshop） | [arXiv:2510.07910](https://arxiv.org/abs/2510.07910)，workshop 不计入 CCF 目录 |
 | Realistic CDSS Drug Dosing with End-to-end Recurrent Q-learning for Dual Vasopressor Control | NeurIPS 2025 Workshop（Learning from Time Series for Health） | [arXiv:2510.01508](https://arxiv.org/abs/2510.01508)，workshop 不计入 CCF 目录 |
+
+测试测试
